@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "skycast-google"
+version = "0.1.0"
+description = "A Python client for Google Maps Geocoding and Weather forecast APIs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28.0",
+]
+authors = [
+    { name = "Albert Mijael Garayar Munive", email = "mijael.gara@gmail.com" }
+]
+license = "MIT"
+keywords = ["weather", "forecast", "google-weather", "google-maps", "skycast"]
+
+[project.urls]
+Homepage = "https://github.com/Gimms11/skycast-google"
+
+[tool.hatch.build.targets.wheel]
+include = [
+    "skycast_google.py",
+]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "skycast_google.py",
+    "README.md",
+    "pyproject.toml",
+]
